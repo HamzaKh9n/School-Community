@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>School Clubs & Updates Platform</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #f4f6f8;
+    }
+
+    header {
+      background: #1f2937;
+      color: white;
+      padding: 15px 30px;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    nav button {
+      background: #374151;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    nav button:hover {
+      background: #4b5563;
+    }
+
+    section {
+      display: none;
+      padding: 30px;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+    }
+
+    /* Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .tag {
+      display: inline-block;
+      background: #e5e7eb;
+      padding: 4px 8px;
+      font-size: 12px;
+      border-radius: 4px;
+      margin-top: 8px;
+    }
+
+    /* Portfolio */
+    .profile {
+      background: white;
+      max-width: 700px;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .profile h3 {
+      margin-top: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>School Clubs & Updates</h1>
+  <nav>
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('clubs')">Clubs</button>
+    <button onclick="showSection('updates')">Updates</button>
+    <button onclick="showSection('portfolio')">My Portfolio</button>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="active">
+  <h2>Welcome 👋</h2>
+  <p>This platform connects all school clubs, updates, and student portfolios in one place.</p>
+
+  <h3>🔥 Featured Clubs</h3>
+  <div class="grid">
+    <div class="card">
+      <h4>Coding Club</h4>
+      <p>Learn programming, build projects, and compete.</p>
+      <span class="tag">Tech</span>
+    </div>
+    <div class="card">
+      <h4>Debate Club</h4>
+      <p>Sharpen your thinking and public speaking.</p>
+      <span class="tag">Communication</span>
+    </div>
+  </div>
+</section>
+
+<!-- CLUBS -->
+<section id="clubs">
+  <h2>All Clubs</h2>
+  <div class="grid">
+    <div class="card">
+      <h4>Coding Club</h4>
+      <p>Projects, hackathons, workshops.</p>
+      <span class="tag">Technology</span>
+    </div>
+
+    <div class="card">
+      <h4>Sports Club</h4>
+      <p>Football, cricket, fitness.</p>
+      <span class="tag">Sports</span>
+    </div>
+
+    <div class="card">
+      <h4>Art Club</h4>
+      <p>Drawing, painting, creativity.</p>
+      <span class="tag">Arts</span>
+    </div>
+  </div>
+</section>
+
+<!-- UPDATES -->
+<section id="updates">
+  <h2>Important Updates</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h4>📢 Coding Competition</h4>
+      <p>Inter-school coding competition next month.</p>
+      <span class="tag">Coding</span>
+    </div>
+
+    <div class="card">
+      <h4>🏆 Sports Meet</h4>
+      <p>Annual sports meet registrations open.</p>
+      <span class="tag">Sports</span>
+    </div>
+
+    <div class="card">
+      <h4>🎨 Art Exhibition</h4>
+      <p>Submit artworks by Friday.</p>
+      <span class="tag">Arts</span>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <h2>My Portfolio</h2>
+
+  <div class="profile">
+    <h3>Hamza Khan</h3>
+    <p><strong>Interests:</strong> Coding, Web Development, Automation</p>
+
+    <h3>Skills</h3>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Python</li>
+      <li>Django (Learning)</li>
+    </ul>
+
+    <h3>Projects</h3>
+    <ul>
+      <li>School Clubs Platform (This website)</li>
+      <li>Django Automation Tool</li>
+    </ul>
+
+    <h3>Clubs</h3>
+    <ul>
+      <li>Coding Club</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  © School Platform Prototype
+</footer>
+
+<script>
+  function showSection(id) {
+    document.querySelectorAll("section").forEach(sec => {
+      sec.classList.remove("active");
+    });
+    document.getElementById(id).classList.add("active");
+  }
+</script>
+
+</body>
+</html>
